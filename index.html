@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Tethered Dinos</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="stage"></div>
+    <div id="top">
+      <span id="score">Gates 0</span>
+      <span id="lives">Lives 3</span>
+      <span id="best">Best 0</span>
+    </div>
+    <p id="hint">Tethered Dinos. Thread the rope through the posts.</p>
+    <div id="panel" hidden>
+      <h2 id="result-title">The rope snapped</h2>
+      <p id="result-score"></p>
+      <div class="row">
+        <button id="restart" type="button">Restart</button>
+      </div>
+    </div>
+    <div id="bar">
+      <button id="left" type="button">Left</button>
+      <button id="right" class="alt" type="button">Right</button>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

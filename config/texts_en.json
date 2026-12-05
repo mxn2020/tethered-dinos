@@ -1,0 +1,12 @@
+{
+  "title": "Tethered Dinos",
+  "hint": "Steer with arrows, A D, or the buttons. Thread the rope through the posts.",
+  "score": "Gates",
+  "lives": "Lives",
+  "best": "Best",
+  "over": "The rope snapped",
+  "result": "Gates cleared",
+  "restart": "Restart",
+  "left": "Left",
+  "right": "Right"
+}

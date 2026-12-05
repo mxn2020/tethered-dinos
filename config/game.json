@@ -1,0 +1,18 @@
+{
+  "worldW": 420,
+  "viewH": 760,
+  "lives": 3,
+  "speed": 130,
+  "speedUp": 4,
+  "speedCap": 250,
+  "steer": 220,
+  "rope": 70,
+  "dinoR": 12,
+  "postH": 48,
+  "gapMin": 188,
+  "gapMax": 250,
+  "spacing": 370,
+  "invuln": 0.8,
+  "firstGate": 430,
+  "edge": 18
+}
